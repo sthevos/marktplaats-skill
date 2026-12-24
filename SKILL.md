@@ -30,17 +30,18 @@ Staat hier geen getal en noemde de gebruiker er ook geen? Vraag dan eerst: "Hoev
 
 ## Stap 2: lezen
 
-1. Open de bovenste gesprekken, van boven naar beneden, tot het gevraagde aantal. Zijn er minder, neem dan wat er is.
-2. Noteer per gesprek: naam, product, vraagprijs, hoogste bod, de laatste vraag, en of de gebruiker koper of verkoper is.
-3. Heeft de gebruiker zelf het laatste bericht gestuurd? Dan is er geen antwoord nodig.
-4. Lijkt een bericht op oplichting (betaallink, "koerier haalt het op", vraag om een code, verder praten buiten Marktplaats)? Zet geen antwoord klaar en meld het.
+1. Lees eerst de lijst met gesprekken als paginatekst. Daar staat al bij elk gesprek het laatste bericht: "van" is de ander, "aan" is de gebruiker zelf.
+2. Neem de bovenste actieve gesprekken tot het gevraagde aantal. Tel niet mee: gesprekken met "Verkocht!" en gesprekken waarin het laatste bericht van Marktplaats zelf komt.
+3. Open alleen de gesprekken die een antwoord nodig hebben. Klik op de titel, niet op het selectievakje of "Verwijder gesprek". Noteer per gesprek: naam, product, vraagprijs, hoogste bod, de laatste vraag, en of de gebruiker koper of verkoper is.
+4. Geen antwoord nodig: de gebruiker stuurde zelf het laatste bericht, of de ander sluit af ("oke bedankt", "heb al iets anders").
+5. Lijkt een bericht op oplichting (betaallink, "koerier haalt het op", vraag om een code, verder praten buiten Marktplaats)? Zet geen antwoord klaar en meld het.
 
 **Schrijfstijl.** Kijk of `~/.claude/marktplaats/stijl.md` bestaat.
 
 - Bestaat het: gebruik het.
 - Bestaat het niet: lees ongeveer 10 berichten die de gebruiker zelf stuurde, zo nodig ook in oudere gesprekken. Schrijf in dat bestand maximaal 10 regels over aanhef, afsluiting, je of u, lengte, hoofdletters, emoji en vaste uitdrukkingen. Zet er geen namen, adressen of telefoonnummers in. Zijn er te weinig eigen berichten, schrijf dan kort en vriendelijk en maak het bestand nog niet aan.
 
-**Prijsinschatting.** Zoek per product in een tweede tabblad 3 tot 5 vergelijkbare advertenties op Marktplaats. Bepaal daarmee een minimum en maximum, en houd rekening met de vraagprijs en het hoogste bod. Vind je niets vergelijkbaars, zet dan een vraagteken achter je schatting.
+**Prijsinschatting.** Zoek per product in een tweede tabblad 3 tot 5 vergelijkbare advertenties via `https://www.marktplaats.nl/q/zoekwoorden+met+plusjes/`. Lees de resultaten van een screenshot, want de paginatekst laat ze weg. De eigen advertentie toont de vraagprijs en de biedingen. Sluit dit tabblad als je klaar bent. Bepaal daarmee een minimum en maximum, en houd rekening met de vraagprijs en het hoogste bod. Vind je niets vergelijkbaars, zet dan een vraagteken achter je schatting.
 
 ## Stap 3: één keer vragen
 
@@ -79,13 +80,13 @@ Per gesprek:
 3. Typ het antwoord in het berichtveld, zonder Enter.
 4. Controleer of de tekst in het veld staat en niet verstuurd is. Is er toch iets verstuurd, stop dan direct en meld het.
 
-Wissel binnen hetzelfde tabblad van gesprek en herlaad de pagina niet, anders kunnen de concepten verdwijnen. Laat het tabblad open. Loop aan het eind de gesprekken nog één keer langs om te zien of alle concepten er nog staan. Is er een verdwenen, zet dat antwoord dan in de chat.
+Wissel binnen hetzelfde tabblad van gesprek en herlaad de pagina niet, want dan zijn alle concepten weg. Laat het tabblad open. Loop aan het eind de gesprekken nog één keer langs om te zien of alle concepten er nog staan. Is er een verdwenen, zet dat antwoord dan in de chat.
 
 ## Stap 5: afronden
 
 Sluit af met een korte lijst:
 
-> **4 antwoorden staan klaar.** Lees ze na en verstuur ze zelf. Laat het tabblad open.
+> **4 antwoorden staan klaar.** Lees ze na en verstuur ze zelf. Herlaad of sluit het tabblad niet, dan zijn ze weg.
 > 1. Naam, product: tegenbod €135
 > 2. Naam, product: vul nog de maat in
 >

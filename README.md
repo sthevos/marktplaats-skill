@@ -20,4 +20,4 @@ Installeer de skill van https://github.com/sthevos/marktplaats-skill in de map ~
 
 1. Typ `/marktplaats 10` voor de bovenste 10 gesprekken.
 2. Geef je prijzen en stijl door, bijvoorbeeld `ok vriendelijk`.
-3. Lees de antwoorden na in Chrome en verstuur ze.
+3. Lees de antwoorden na in Chrome en verstuur ze. Herlaad de pagina niet, dan zijn ze weg.
